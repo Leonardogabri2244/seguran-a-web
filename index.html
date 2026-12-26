@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pacman Segurança</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="pacman"></span>
+            <h2>PACMAN SEGURANÇA</h2>
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#golpes">Golpes</a>
+            <a href="#protecao">Proteção</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="inicio" id="inicio">
+            <div class="inicio-texto">
+                <h1>Sua segurança começa com a informação.</h1>
+
+                <p>
+                    Aprenda a identificar golpes virtuais,
+                    proteger suas contas e navegar com mais segurança.
+                </p>
+
+                <a href="#golpes" class="botao">Começar a aprender</a>
+            </div>
+        </section>
+
+        <section id="golpes">
+            <h2>Golpes mais comuns na internet</h2>
+
+            <p class="descricao">
+                Conheça algumas ameaças que podem aparecer no seu dia a dia.
+            </p>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Phishing</h3>
+                    <p>
+                        Mensagens falsas que tentam enganar pessoas
+                        para conseguir senhas e informações pessoais.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Golpe do Pix</h3>
+                    <p>
+                        Criminosos podem se passar por conhecidos
+                        ou empresas para pedir transferências.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Falso suporte</h3>
+                    <p>
+                        Pessoas fingem trabalhar em empresas de tecnologia
+                        para conseguir acesso a contas e dispositivos.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Roubo de contas</h3>
+                    <p>
+                        Acontece quando alguém consegue acesso
+                        indevido às contas de outra pessoa.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="protecao">
+            <h2>Como se proteger?</h2>
+
+            <div class="dicas">
+                <div class="dica">
+                    <h3>Senhas fortes</h3>
+                    <p>Use senhas diferentes e difíceis de adivinhar.</p>
+                </div>
+
+                <div class="dica">
+                    <h3>Verificação em duas etapas</h3>
+                    <p>Ative uma camada extra de proteção nas suas contas.</p>
+                </div>
+
+                <div class="dica">
+                    <h3>Cuidado com links</h3>
+                    <p>Confira o endereço antes de clicar em links recebidos.</p>
+                </div>
+
+                <div class="dica">
+                    <h3>Atualizações</h3>
+                    <p>Mantenha seus aplicativos e dispositivos atualizados.</p>
+                </div>
+
+                <div class="dica">
+                    <h3>Não compartilhe códigos</h3>
+                    <p>Nunca envie códigos de verificação para desconhecidos.</p>
+                </div>
+
+                <div class="dica">
+                    <h3>Confira antes de pagar</h3>
+                    <p>Verifique o destinatário antes de fazer um Pix.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz">
+            <h2>Teste seus conhecimentos</h2>
+
+            <div class="quiz-box">
+                <p id="pergunta">Carregando pergunta...</p>
+
+                <div id="alternativas"></div>
+
+                <p id="resultado"></p>
+
+                <button id="proxima" type="button" hidden>
+                    Próxima pergunta
+                </button>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre o projeto</h2>
+
+            <p>
+                O Pacman Segurança é um projeto educativo criado
+                para compartilhar informações sobre segurança digital
+                e ajudar pessoas a utilizarem a internet com mais cuidado.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Pacman Segurança - Projeto educativo © <span id="ano"></span></p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
